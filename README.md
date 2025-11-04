@@ -73,6 +73,7 @@ Antes de rodar, certifique-se de ter instalado:
 - Redis em execução local (`localhost:6379`)
 - Navegador Google Chrome (para o Selenium)
 - Chromedriver (instalado automaticamente via `webdriver-manager`)
+- Chave da API OMDB na variavel API_OMDB_KEY em /env/env.py
 
 ---
 
